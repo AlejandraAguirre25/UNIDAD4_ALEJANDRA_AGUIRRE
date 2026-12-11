@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\bin\Debug\net11.0\Grafo.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\bin\Debug\net11.0\Grafo.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\bin\Debug\net11.0\Grafo.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\bin\Debug\net11.0\Grafo.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\bin\Debug\net11.0\Grafo.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\bin\Debug\net11.0\Grafo.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\Grafo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\Grafo.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\Grafo.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\Grafo.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\Grafo.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\Grafo.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\refint\Grafo.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\Grafo.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\Grafo.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\ref\Grafo.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Unidad_4_Nueva_Entrega\Grafo\obj\Debug\net11.0\Grafo.csproj.Up2Date
